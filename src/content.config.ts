@@ -27,6 +27,8 @@ const projects = defineCollection({
       iconTone: z.enum(['primary', 'secondary', 'tertiary']).default('primary'),
       featured: z.boolean().default(false),
       badge: z.string().optional(),
+      /** Buttons that leave the site (store listing, the app's website), on the homepage card and the project page; the first is filled */
+      links: z.array(z.object({ label: z.string(), href: z.string().url(), icon: z.enum(iconNames).optional() })).max(2).default([]),
 
       // Project page
       stack: z.array(z.string()),

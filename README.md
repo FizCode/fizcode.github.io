@@ -36,9 +36,9 @@ A high-performance, static portfolio website built for Android Developers. Desig
 │   ├── content/projects/      # One Markdown file per project
 │   ├── content.config.ts      # Schema of the projects collection
 │   ├── data/                  # Site info and the icon set
-│   ├── layouts/               # Layout.astro
+│   ├── layouts/               # Layout.astro, Redirect.astro (a page that only forwards to another address)
 │   ├── lib/                   # Project queries, theme and shape helpers
-│   ├── pages/                 # index.astro, projects/[slug].astro, privacy/animanga.astro (the app's privacy policy)
+│   ├── pages/                 # index.astro, projects/[slug].astro, privacy/animanga.astro (redirects to the app's privacy policy on animanga.fizcode.dev)
 │   ├── scripts/               # Client scripts (theme, scrolling, shape morph)
 │   └── styles/                # tokens.css, base.css, prose.css
 ├── astro.config.mjs

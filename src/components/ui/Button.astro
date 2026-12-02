@@ -8,16 +8,21 @@ interface Props {
   variant?: 'filled' | 'tonal';
   icon?: IconName;
   disabled?: boolean;
+  /** Open the link in a new tab (links that leave the site) */
+  newTab?: boolean;
   class?: string;
 }
 
-const { href, size = 'lg', variant = 'filled', icon, disabled = false, class: className } = Astro.props;
+const { href, size = 'lg', variant = 'filled', icon, disabled = false, newTab = false, class: className } = Astro.props;
+const opensTab = Boolean(href && newTab);
 const Tag = href ? 'a' : 'button';
 ---
 
 <Tag
   class:list={['btn', size, variant, { 'with-icon': icon }, className]}
   href={href}
+  target={opensTab ? '_blank' : undefined}
+  rel={opensTab ? 'noopener' : undefined}
   type={href ? undefined : 'button'}
   disabled={href ? undefined : disabled}
 >

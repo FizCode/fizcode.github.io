@@ -9,11 +9,14 @@ role: Design & development
 # homepage card
 featured: true
 badge: Featured · My own app
+links:
+  - { label: Get it on Google Play, href: 'https://play.google.com/store/apps/details?id=dev.fizcode.animanga', icon: download }
+  - { label: animanga.fizcode.dev, href: 'https://animanga.fizcode.dev', icon: external }
 tags: [Compose, Koin, Ktor, Navigation 3]
 icon: grid
 
 stack: [Kotlin, Jetpack Compose, Material 3, Koin, Ktor, Navigation 3, AniList, MyAnimeList]
-statChip: Alpha · Coming to Google Play
+statChip: Live on Google Play
 screens:
   - { src: ./animanga/dashboard.png, alt: AniManga Info home screen with Current Season, Top Airing and Top Ranking anime }
   - { src: ./animanga/seasonal.png, alt: Seasonal list for Fall 2026 with ratings, studios and genres }
@@ -50,6 +53,8 @@ next: cashier
 
 AniManga Info is my own app for following **seasonal anime and manga**, designed and built end to end.
 
-It is in alpha and coming to Google Play.
+It is live on [Google Play](https://play.google.com/store/apps/details?id=dev.fizcode.animanga), and it has its own website, [animanga.fizcode.dev](https://animanga.fizcode.dev), with a tour of the app and its privacy policy.
 
-Read the app's [privacy policy](/privacy/animanga/).
+There is no account, no ads and no tracking: bookmarks and settings stay on the phone, and the anime and manga data comes straight from AniList and MyAnimeList.
+
+Read the app's [privacy policy](https://animanga.fizcode.dev/privacy/).
