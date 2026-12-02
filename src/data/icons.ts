@@ -7,6 +7,8 @@ export const icons = {
   'moon': '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
   'send': '<path d="M4 20l16-8L4 4l3 8-3 8z"/><path d="M7 12h6"/>',
   'arrow-right': '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  'download': '<path d="M12 4v11M7 10l5 5 5-5"/><path d="M5 20h14"/>',
+  'external': '<path d="M9 6H5a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-4"/><path d="M14 4h6v6"/><path d="M20 4l-9 9"/>',
   'components': '<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="3.5"/><rect x="3" y="14" width="7" height="7" rx="3.5"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
   'receipt': '<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>',
   'play': '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/>',

@@ -30,6 +30,7 @@ const href = (project: IndexedProject) => `/projects/${project.id}/`;
           tags={featured.data.tags}
           title={featured.data.title}
           chip={featured.data.statChip}
+          links={featured.data.links}
           screen={featured.data.screens[0]}
         >
           {featured.data.summary}
