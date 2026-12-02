@@ -9,7 +9,8 @@ interface Props {
 }
 
 const { project } = Astro.props;
-const { title, emphasis, summary, platform, stack, role, year, team, links } = project.data;
+// `links` defaults to [] in the schema; the fallback covers content cached before the field existed
+const { title, emphasis, summary, platform, stack, role, year, team, links = [] } = project.data;
 
 // The emphasised part of the title is set bold, the rest light
 const [lead, strong] = emphasis && title.endsWith(emphasis) ? [title.slice(0, -emphasis.length), emphasis] : ['', title];
